@@ -1,11 +1,11 @@
 {
   "name": "chronos",
   "version": "1.0.0",
-  "description": "CHRONOS Luxury Watches — MERN Stack",
+  "description": "CHRONOS Luxury Watches \u2014 MERN Stack",
   "scripts": {
     "install:all": "cd server && npm install && cd ../client && npm install",
-    "dev:server": "cd server && npm run dev",
-    "dev:client": "cd client && npm run dev",
+    "dev:server": "node init && cd server && npm run dev",
+    "dev:client": "node init && cd client && npm run dev",
     "seed": "cd server && npm run seed"
   }
 }
